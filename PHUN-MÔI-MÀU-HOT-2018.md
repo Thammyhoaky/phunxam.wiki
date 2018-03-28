@@ -2,7 +2,7 @@
 ## Phun môi màu hot 2018, bạn đã update “hot trend’’ mới nhất hay chưa?
 Bạn là một cô nàng thích cập nhật xu hướng và không bao giờ đi sau bất kì trào lưu nào, nhất là những trào lưu thẩm mỹ và làm đẹp? Nếu vậy, chắc chắn bạn không thể bỏ qua bảng phun môi màu hot 2018 được gợi ý sau đây.
 
-Một đôi môi hồng tự nhiên sẽ góp phần làm nên sự quyến rũ và dịu dàng của bạn. Đồng thời, một làn môi tươi tắn, căng tràn cũng làm bạn trở nên tỏa sáng và nổi bật ở bất kì đâu. Nếu bạn đang có mong ước làm đẹp cho đôi môi, phun môi thẩm mỹ chính là phương pháp hiệu quả nhất mà bạn nên áp dụng. Và để lựa chọn cho mình một màu phun môi phù hợp với bản thân mà vẫn theo kịp xu hướng, bạn cần tìm hiểu ngay những màu phun môi hot năm2018. Hãy cùng tham khảo nhé!
+Một đôi sẽ góp phần làm nên sự quyến rũ và dịu dàng của bạn. Đồng thời, một làn môi tươi tắn, căng tràn cũng làm bạn trở nên tỏa sáng và nổi bật ở bất kì đâu. Nếu bạn đang có mong ước làm đẹp cho đôi môi, phun môi thẩm mỹ chính là phương pháp hiệu quả nhất mà bạn nên áp dụng. Và để lựa chọn cho mình một màu phun môi phù hợp với bản thân mà vẫn theo kịp xu hướng, bạn cần tìm hiểu ngay những màu phun môi hot năm2018. Hãy cùng tham khảo nhé!
 
 ### Phun môi màu hồng đào
 
@@ -44,11 +44,4 @@ Màu sắc cuối cùng trong bảng phun môi màu hot 2018 chính là màu đ�
 
 Trên đây là những tone màu xu hướng mà những ai đang có ý định phun môi màu hot 2018 cần tham khảo. Hy vọng với những gợi ý này, bạn sẽ tìm được một tone màu phun môi phù hợp nhất với làn da và cá tính của mình!
 
-## TIN LIÊN QUAN
-
-Bí quyết làm môi lên màu tự nhiên chuẩn đẹp chỉ sau 45 phút
-Phun môi màu đỏ hồng
-Môi màu đỏ hồng - Bí kíp giúp nàng đẹp ngọt ngào và quyến rũ
-Dẫn đầu xu thế với 5 màu xăm môi nổi bật nhất
-Nên ăn gì sau khi phun xăm môi ?
-“Bật mí” cách chăm sóc sau phun môi đúng chuẩn cho bạn gái
+Nguồn : http://thammyhoaky.vn/phun-moi-mau-do-hong-476.htm
